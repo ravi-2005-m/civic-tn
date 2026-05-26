@@ -1,0 +1,5 @@
+# SAMPLE DATA — replace with current MLA list from https://www.tnsec.tn.gov.in/ before production
+constituency_number,name,name_tamil,party,term_start,photo_url
+1,SAMPLE MLA Name,மாதிரி பெயர்,DMK,2021-05-07,
+2,SAMPLE MLA Name 2,மாதிரி பெயர் 2,AIADMK,2021-05-07,
+3,SAMPLE MLA Name 3,மாதிரி பெயர் 3,DMK,2021-05-07,

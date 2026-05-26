@@ -1,0 +1,13 @@
+# SAMPLE DATA — full pincode→constituency mapping is ~38000 rows. Replace before production.
+pincode,constituency_number,district
+600001,15,Chennai
+600002,15,Chennai
+600003,16,Chennai
+600004,21,Chennai
+600005,21,Chennai
+600006,21,Chennai
+600007,15,Chennai
+600008,15,Chennai
+600009,16,Chennai
+600010,14,Chennai
+600040,7,Tiruvallur

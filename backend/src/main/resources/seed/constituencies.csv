@@ -1,0 +1,235 @@
+number,name,name_tamil,district,region
+1,Gummidipoondi,கும்மிடிப்பூண்டி,Tiruvallur,North TN
+2,Ponneri,பொன்னேரி,Tiruvallur,North TN
+3,Tiruttani,திருத்தணி,Tiruvallur,North TN
+4,Thiruvallur,திருவள்ளூர்,Tiruvallur,North TN
+5,Poonamallee,பூந்தமல்லி,Tiruvallur,North TN
+6,Avadi,ஆவடி,Tiruvallur,North TN
+7,Maduravoyal,மதுரவாயல்,Tiruvallur,North TN
+8,Ambattur,அம்பத்தூர்,Tiruvallur,North TN
+9,Madavaram,மாதவரம்,Chennai,North TN
+10,Tiruvottiyur,திருவொற்றியூர்,Chennai,North TN
+11,Dr. Radhakrishnan Nagar,டாக்டர் ராதாகிருஷ்ணன் நகர்,Chennai,North TN
+12,Perambur,பெரம்பூர்,Chennai,North TN
+13,Kolathur,கொளத்தூர்,Chennai,North TN
+14,Villivakkam,விள்ளிவாக்கம்,Chennai,North TN
+15,Thiru-Vi-Ka-Nagar,திரு-வி-க-நகர்,Chennai,North TN
+16,Egmore,எழும்பூர்,Chennai,North TN
+17,Royapuram,ராயபுரம்,Chennai,North TN
+18,Harbour,துறைமுகம்,Chennai,North TN
+19,Chepauk-Thiruvallikeni,சேப்பாக்கம்-திருவல்லிக்கேணி,Chennai,North TN
+20,Thousand Lights,ஆயிரம் விளக்கு,Chennai,North TN
+21,Anna Nagar,அண்ணா நகர்,Chennai,North TN
+22,Virugambakkam,விருகம்பாக்கம்,Chennai,North TN
+23,Saidapet,சைதாப்பேட்டை,Chennai,North TN
+24,Thiyagarayanagar,தியாகராய நகர்,Chennai,North TN
+25,Mylapore,மயிலாப்பூர்,Chennai,North TN
+26,Velachery,வேளச்சேரி,Chennai,North TN
+27,Sholinganallur,சோழிங்கநல்லூர்,Chengalpattu,North TN
+28,Alandur,ஆலந்தூர்,Chengalpattu,North TN
+29,Sriperumbudur,ஸ்ரீபெரும்புதூர்,Kanchipuram,North TN
+30,Pallavaram,பல்லாவரம்,Chengalpattu,North TN
+31,Tambaram,தாம்பரம்,Chengalpattu,North TN
+32,Chengalpattu,செங்கல்பட்டு,Chengalpattu,North TN
+33,Thiruporur,திருப்போரூர்,Chengalpattu,North TN
+34,Cheyyur,செய்யூர்,Chengalpattu,North TN
+35,Madurantakam,மதுராந்தகம்,Chengalpattu,North TN
+36,Uthiramerur,உத்திரமேரூர்,Kanchipuram,North TN
+37,Kancheepuram,காஞ்சிபுரம்,Kanchipuram,North TN
+38,Arakkonam,அரக்கோணம்,Ranipet,North TN
+39,Sholingur,சோளிங்கர்,Ranipet,North TN
+40,Katpadi,காட்பாடி,Vellore,North TN
+41,Ranipet,ராணிப்பேட்டை,Ranipet,North TN
+42,Arcot,ஆற்காடு,Ranipet,North TN
+43,Vellore,வேலூர்,Vellore,North TN
+44,Anaikattu,ஆனைக்கட்டு,Vellore,North TN
+45,Kilvaithinankuppam,கீழ்வைதிநான்குப்பம்,Vellore,North TN
+46,Gudiyatham,குடியாத்தம்,Vellore,North TN
+47,Vaniyambadi,வாணியம்பாடி,Tirupathur,North TN
+48,Ambur,ஆம்பூர்,Tirupathur,North TN
+49,Jolarpet,ஜோலார்பேட்டை,Tirupathur,North TN
+50,Tirupattur,திருப்பத்தூர்,Tirupathur,North TN
+51,Uthangarai,உத்தங்கரை,Krishnagiri,North TN
+52,Bargur,பர்கூர்,Krishnagiri,North TN
+53,Krishnagiri,கிருஷ்ணகிரி,Krishnagiri,North TN
+54,Veppanahalli,வேப்பனஹள்ளி,Krishnagiri,North TN
+55,Hosur,ஓசூர்,Krishnagiri,North TN
+56,Thalli,தள்ளி,Krishnagiri,North TN
+57,Palacode,பாலக்கோடு,Dharmapuri,North TN
+58,Pennagaram,பென்னாகரம்,Dharmapuri,North TN
+59,Dharmapuri,தர்மபுரி,Dharmapuri,North TN
+60,Pappireddippatti,பாப்பிரெட்டிப்பட்டி,Dharmapuri,North TN
+61,Harur,அரூர்,Dharmapuri,North TN
+62,Chengam,செங்கம்,Tiruvannamalai,North TN
+63,Tiruvannamalai,திருவண்ணாமலை,Tiruvannamalai,North TN
+64,Kilpennathur,கீழ்பென்னாத்தூர்,Tiruvannamalai,North TN
+65,Kalasapakkam,களசப்பாக்கம்,Tiruvannamalai,North TN
+66,Polur,போளூர்,Tiruvannamalai,North TN
+67,Arani,ஆரணி,Tiruvannamalai,North TN
+68,Cheyyar,செய்யாறு,Tiruvannamalai,North TN
+69,Vandavasi,வந்தவாசி,Tiruvannamalai,North TN
+70,Gingee,செஞ்சி,Viluppuram,North TN
+71,Mailam,மயிலம்,Viluppuram,North TN
+72,Tindivanam,திண்டிவனம்,Viluppuram,North TN
+73,Vanur,வானூர்,Viluppuram,North TN
+74,Villupuram,விழுப்புரம்,Viluppuram,North TN
+75,Vikravandi,விக்கிரவாண்டி,Viluppuram,North TN
+76,Tirukkoyilur,திருக்கோயிலூர்,Kallakurichi,North TN
+77,Ulundurpettai,உளுந்தூர்பேட்டை,Kallakurichi,North TN
+78,Rishivandiyam,ரிஷிவந்தியம்,Kallakurichi,North TN
+79,Sankarapuram,சங்கராபுரம்,Kallakurichi,North TN
+80,Kallakurichi,கள்ளக்குறிச்சி,Kallakurichi,North TN
+81,Gangavalli,கங்கவல்லி,Salem,Western TN
+82,Attur,ஆத்தூர்,Salem,Western TN
+83,Yercaud,ஏற்காடு,Salem,Western TN
+84,Omalur,ஓமலூர்,Salem,Western TN
+85,Mettur,மேட்டூர்,Salem,Western TN
+86,Edappadi,எடப்பாடி,Salem,Western TN
+87,Sankari,சங்ககிரி,Salem,Western TN
+88,Salem West,சேலம் மேற்கு,Salem,Western TN
+89,Salem North,சேலம் வடக்கு,Salem,Western TN
+90,Salem South,சேலம் தெற்கு,Salem,Western TN
+91,Veerapandi,வீரபாண்டி,Salem,Western TN
+92,Rasipuram,ராசிபுரம்,Namakkal,Western TN
+93,Senthamangalam,செந்தமங்கலம்,Namakkal,Western TN
+94,Namakkal,நாமக்கல்,Namakkal,Western TN
+95,Paramathi-Velur,பரமத்தி-வேலூர்,Namakkal,Western TN
+96,Tiruchengode,திருச்செங்கோடு,Namakkal,Western TN
+97,Kumarapalayam,குமாரபாளையம்,Namakkal,Western TN
+98,Erode East,ஈரோடு கிழக்கு,Erode,Western TN
+99,Erode West,ஈரோடு மேற்கு,Erode,Western TN
+100,Modakkurichi,மொடக்குறிச்சி,Erode,Western TN
+101,Perundurai,பெருந்துறை,Erode,Western TN
+102,Bhavani,பவானி,Erode,Western TN
+103,Anthiyur,அந்தியூர்,Erode,Western TN
+104,Gobichettipalayam,கோபிசெட்டிப்பாளையம்,Erode,Western TN
+105,Bhavanisagar,பவானிசாகர்,Erode,Western TN
+106,Udhagamandalam,உதகமண்டலம்,Nilgiris,Western TN
+107,Gudalur,குடலூர்,Nilgiris,Western TN
+108,Coonoor,குன்னூர்,Nilgiris,Western TN
+109,Mettuppalayam,மேட்டுப்பாளையம்,Coimbatore,Western TN
+110,Avanashi,அவிநாசி,Tiruppur,Western TN
+111,Tiruppur North,திருப்பூர் வடக்கு,Tiruppur,Western TN
+112,Tiruppur South,திருப்பூர் தெற்கு,Tiruppur,Western TN
+113,Palladam,பல்லடம்,Tiruppur,Western TN
+114,Sulur,சூலூர்,Coimbatore,Western TN
+115,Kavundampalayam,கவுண்டம்பாளையம்,Coimbatore,Western TN
+116,Coimbatore North,கோயம்புத்தூர் வடக்கு,Coimbatore,Western TN
+117,Thondamuthur,தொண்டாமுத்தூர்,Coimbatore,Western TN
+118,Coimbatore South,கோயம்புத்தூர் தெற்கு,Coimbatore,Western TN
+119,Singanallur,சிங்காநல்லூர்,Coimbatore,Western TN
+120,Kinathukadavu,கிணத்துக்கடவு,Coimbatore,Western TN
+121,Pollachi,பொள்ளாச்சி,Coimbatore,Western TN
+122,Valparai,வால்பாறை,Coimbatore,Western TN
+123,Udumalaipettai,உடுமலைப்பேட்டை,Tiruppur,Western TN
+124,Madathukulam,மடத்துக்குளம்,Tiruppur,Western TN
+125,Dharapuram,தாராபுரம்,Tiruppur,Western TN
+126,Kangayam,காங்கேயம்,Tiruppur,Western TN
+127,Karur,கரூர்,Karur,Central TN
+128,Aravakurichi,அரவக்குறிச்சி,Karur,Central TN
+129,Velur,வேலூர்,Namakkal,Western TN
+130,Krishnarayapuram,கிருஷ்ணராயபுரம்,Karur,Central TN
+131,Kulithalai,குளித்தலை,Karur,Central TN
+132,Manapparai,மணப்பாறை,Tiruchirappalli,Central TN
+133,Srirangam,ஸ்ரீரங்கம்,Tiruchirappalli,Central TN
+134,Tiruchirappalli West,திருச்சிராப்பள்ளி மேற்கு,Tiruchirappalli,Central TN
+135,Tiruchirappalli East,திருச்சிராப்பள்ளி கிழக்கு,Tiruchirappalli,Central TN
+136,Thiruverumbur,திருவெறும்பூர்,Tiruchirappalli,Central TN
+137,Lalgudi,லால்குடி,Tiruchirappalli,Central TN
+138,Manachanallur,மணச்சநல்லூர்,Tiruchirappalli,Central TN
+139,Musiri,முசிறி,Tiruchirappalli,Central TN
+140,Thuraiyur,துறையூர்,Tiruchirappalli,Central TN
+141,Perambalur,பெரம்பலூர்,Perambalur,Central TN
+142,Kunnam,குன்னம்,Perambalur,Central TN
+143,Ariyalur,அரியலூர்,Ariyalur,Central TN
+144,Jayankondam,ஜெயங்கொண்டம்,Ariyalur,Central TN
+145,Tittakudi,திட்டக்குடி,Cuddalore,Central TN
+146,Vriddhachalam,விருத்தாசலம்,Cuddalore,Central TN
+147,Neyveli,நெய்வேலி,Cuddalore,Central TN
+148,Panruti,பண்ருட்டி,Cuddalore,Central TN
+149,Cuddalore,கடலூர்,Cuddalore,Central TN
+150,Kurinjipadi,குறிஞ்சிப்பாடி,Cuddalore,Central TN
+151,Bhuvanagiri,புவனகிரி,Cuddalore,Central TN
+152,Chidambaram,சிதம்பரம்,Cuddalore,Central TN
+153,Kattumannarkoil,கட்டுமன்னார்கோயில்,Cuddalore,Central TN
+154,Sirkazhi,சீர்காழி,Mayiladuthurai,Cauvery Delta
+155,Mayiladuthurai,மயிலாடுதுறை,Mayiladuthurai,Cauvery Delta
+156,Poompuhar,பூம்புகார்,Mayiladuthurai,Cauvery Delta
+157,Papanasam,பாபநாசம்,Thanjavur,Cauvery Delta
+158,Thiruvaiyaru,திருவையாறு,Thanjavur,Cauvery Delta
+159,Thanjavur,தஞ்சாவூர்,Thanjavur,Cauvery Delta
+160,Orathanadu,ஒரத்தநாடு,Thanjavur,Cauvery Delta
+161,Pattukkottai,பட்டுக்கோட்டை,Thanjavur,Cauvery Delta
+162,Peravurani,பேராவூரணி,Thanjavur,Cauvery Delta
+163,Gandharvakottai,கந்தர்வகோட்டை,Pudukkottai,Delta TN
+164,Viralimalai,விராலிமலை,Pudukkottai,Delta TN
+165,Pudukkottai,புதுக்கோட்டை,Pudukkottai,Delta TN
+166,Thirumayam,திருமயம்,Pudukkottai,Delta TN
+167,Alangudi,அலங்குடி,Pudukkottai,Delta TN
+168,Aranthangi,அறந்தாங்கி,Pudukkottai,Delta TN
+169,Thiruvarur,திருவாரூர்,Tiruvarur,Cauvery Delta
+170,Nannilam,நன்னிலம்,Tiruvarur,Cauvery Delta
+171,Thiruthuraipoondi,திருத்துறைப்பூண்டி,Tiruvarur,Cauvery Delta
+172,Mannargudi,மன்னார்குடி,Tiruvarur,Cauvery Delta
+173,Thiruvidaimarudur,திருவிடைமருதூர்,Thanjavur,Cauvery Delta
+174,Kumbakonam,கும்பகோணம்,Thanjavur,Cauvery Delta
+175,Nagapattinam,நாகப்பட்டினம்,Nagapattinam,Cauvery Delta
+176,Kilvelur,கீழ்வேளூர்,Nagapattinam,Cauvery Delta
+177,Vedaranyam,வேதாரண்யம்,Nagapattinam,Cauvery Delta
+178,Karaikudi Rural,காரைக்குடி கிராமப்புறம்,Sivaganga,Southern TN
+179,Paramakudi,பரமக்குடி,Ramanathapuram,Southern TN
+180,Tiruvadanai,திருவாடானை,Ramanathapuram,Southern TN
+181,Ramanathapuram,ராமநாதபுரம்,Ramanathapuram,Southern TN
+182,Mudhukulathur,முதுகுளத்தூர்,Ramanathapuram,Southern TN
+183,Vilathikulam,விளாத்திகுளம்,Thoothukudi,Southern TN
+184,Thoothukudi,தூத்துக்குடி,Thoothukudi,Southern TN
+185,Tiruchendur,திருச்செந்தூர்,Thoothukudi,Southern TN
+186,Srivaikuntam,ஸ்ரீவைகுண்டம்,Thoothukudi,Southern TN
+187,Ottapidaram,ஓட்டப்பிடாரம்,Thoothukudi,Southern TN
+188,Kovilpatti,கோவில்பட்டி,Thoothukudi,Southern TN
+189,Sankarankovil,சங்கரன்கோவில்,Tenkasi,Southern TN
+190,Vasudevanallur,வாசுதேவநல்லூர்,Tenkasi,Southern TN
+191,Kadayanallur,கடையநல்லூர்,Tenkasi,Southern TN
+192,Tenkasi,தென்காசி,Tenkasi,Southern TN
+193,Alangulam,ஆலங்குளம்,Tenkasi,Southern TN
+194,Tirunelveli,திருநெல்வேலி,Tirunelveli,Southern TN
+195,Ambasamudram,அம்பாசமுத்திரம்,Tirunelveli,Southern TN
+196,Palayamkottai,பாளையங்கோட்டை,Tirunelveli,Southern TN
+197,Nanguneri,நாங்குநேரி,Tirunelveli,Southern TN
+198,Radhapuram,ராதாபுரம்,Tirunelveli,Southern TN
+199,Kanniyakumari,கன்னியாகுமரி,Kanniyakumari,Southern TN
+200,Nagercoil,நாகர்கோவில்,Kanniyakumari,Southern TN
+201,Colachel,கொளச்சல்,Kanniyakumari,Southern TN
+202,Padmanabhapuram,பத்மநாபபுரம்,Kanniyakumari,Southern TN
+203,Vilavancode,விளவங்கோடு,Kanniyakumari,Southern TN
+204,Killiyoor,கிள்ளியூர்,Kanniyakumari,Southern TN
+205,Aruppukkottai,அருப்புக்கோட்டை,Virudhunagar,Southern TN
+206,Tiruchuli,திருச்சுழி,Virudhunagar,Southern TN
+207,Sivakasi,சிவகாசி,Virudhunagar,Southern TN
+208,Virudhunagar,விருதுநகர்,Virudhunagar,Southern TN
+209,Sattur,சாத்தூர்,Virudhunagar,Southern TN
+210,Srivilliputhur,ஸ்ரீவில்லிபுத்தூர்,Virudhunagar,Southern TN
+211,Rajapalayam,ராஜபாளையம்,Virudhunagar,Southern TN
+212,Tirupparankundram,திருப்பரங்குன்றம்,Madurai,Southern TN
+213,Madurai East,மதுரை கிழக்கு,Madurai,Southern TN
+214,Sholavandan,சோழவந்தான்,Madurai,Southern TN
+215,Madurai North,மதுரை வடக்கு,Madurai,Southern TN
+216,Madurai South,மதுரை தெற்கு,Madurai,Southern TN
+217,Madurai Central,மதுரை மத்தி,Madurai,Southern TN
+218,Madurai West,மதுரை மேற்கு,Madurai,Southern TN
+219,Melur,மேலூர்,Madurai,Southern TN
+220,Usilampatti,உசிலம்பட்டி,Madurai,Southern TN
+221,Andipatti,ஆண்டிப்பட்டி,Theni,Southern TN
+222,Periyakulam,பெரியகுளம்,Theni,Southern TN
+223,Bodinayakanur,போடிநாயக்கனூர்,Theni,Southern TN
+224,Cumbum,கம்பம்,Theni,Southern TN
+225,Periyakulam Rural,பெரியகுளம் கிராமப்புறம்,Theni,Southern TN
+226,Bodi West,போடி மேற்கு,Theni,Southern TN
+227,Sivaganga,சிவகங்கை,Sivaganga,Southern TN
+228,Manamadurai,மானாமதுரை,Sivaganga,Southern TN
+229,Tirupathur,திருப்பத்தூர்,Sivaganga,Southern TN
+230,Karaikudi,காரைக்குடி,Sivaganga,Southern TN
+231,Ilayangudi,இளையாங்குடி,Sivaganga,Southern TN
+232,Devakottai,தேவகோட்டை,Sivaganga,Southern TN
+233,Singampunari,சிங்கம்புணரி,Sivaganga,Southern TN
+234,Hosur Rural,ஓசூர் கிராமப்புறம்,Krishnagiri,North TN
